@@ -2,7 +2,7 @@
 
 Analysis of 2,073 LinkedIn job postings.
 
-![Top 15 Skills by Role (Entry-Level)](outputs/skill_heatmap.png)
+![Top 15 Skills by Role (Entry-Level)](Outputs/skill_heatmap.png)
 
 ## TL;DR
 
@@ -32,35 +32,35 @@ The core analytical challenge was extracting structured skill information from u
 
 ### Q1: Top skills for entry-level Data Analysts
 
-![Top 15 skills for entry-level Data Analysts](outputs/q1_top_skills.png)
+![Top 15 skills for entry-level Data Analysts](Outputs/q1_top_skills.png)
 
 Across 113 entry-level Data Analyst postings, the top three skills are SQL (32.8%), Excel (30.2%), and Machine Learning (29.3%). SQL and Excel are the expected staples, but ML at #3 is striking — likely because modern entry-level JDs increasingly list "exposure to ML" as a nice-to-have, not because deep ML competence is genuinely required at this level. Python (19.8%), Statistics (17.2%), and Tableau (12.9%) round out the next tier. The takeaway for someone entering this market: SQL is the floor, Excel is non-negotiable, and basic ML literacy is no longer optional.
 
 
 ### Q2: Differentiator skills — rare but high-paying
 
-![Skill frequency vs median salary](outputs/q2_differentiators.png)
+![Skill frequency vs median salary](Outputs/q2_differentiators.png)
 
 Plotting frequency against median salary reveals a clean pattern: AI/ML skills cluster in the upper-left quadrant — rare in postings, well-paid when present. Deep Learning postings command a +60,801 USD premium over the overall median, LLM +59,126, Generative AI +54,851. Two findings only the chart reveals: Excel sits below the overall median (it's a job-getter, not a salary-mover), and SQL sits exactly at the median (required for entry but no premium). One important caveat: these premiums partly reflect that AI/ML skills appear mostly in senior roles which inherently pay more — the dollar gap is partly a level effect, not a pure skill effect.
 
 
 ### Q3: How requirements shift from early career to mid-senior
 
-![Skills that rise and fall](outputs/q3_career_progression.png)
+![Skills that rise and fall](Outputs/q3_career_progression.png)
 
 Within the Data Analyst track, the move from Early Career to Mid-Senior brings a +31,800 USD salary jump (88K → 120K) and a sharp shift in skill expectations. SQL nearly doubles in importance (38% → 71%), and Tableau, Python, R, AWS, and Snowflake all gain ground. The surprise is the reverse direction: Machine Learning drops from 24% to 9%. Combined with Q1, this suggests ML is a junior-level buzzword in Data Analyst JDs rather than a real specialization in the track — senior Data Analysts deepen in SQL, BI tools, and statistics, while ML belongs to the Data Scientist track.
 
 
 ### Q4: The highest-paying skills
 
-![Top 15 highest-paying skills](outputs/q4_highest_paying.png)
+![Top 15 highest-paying skills](Outputs/q4_highest_paying.png)
 
 None of the top 15 highest-paying skills are common. Every skill earning above the overall median (121,949 USD) appears in fewer than 30% of postings: Deep Learning, LLM, PyTorch, Generative AI, TensorFlow, Spark, Scikit-learn, Machine Learning, NLP, Databricks, Java, A/B Testing, GCP, Computer Vision, Regression. The top-paying band is composed of AI/ML methods, modern data infrastructure (Spark, Databricks, GCP), and specialized statistical techniques. The implication reframes the foundational stack (SQL, Python, Excel, BI tools) — they are prerequisites that get you the job, not differentiators that push pay above median.
 
 
 ### Q5: AI/ML prevalence and salary premium
 
-![Median salary with vs without AI/ML](outputs/q5_ai_premium.png)
+![Median salary with vs without AI/ML](Outputs/q5_ai_premium.png)
 
 About 25.3% of all analyst-type postings now mention some AI/ML skill, with sharp distribution by role: ML/AI Engineer (95%), Data Scientist (81%), Data Analyst (14%), BI/Analytics (10%), Business Analyst (1%). The aggregate salary premium for AI/ML mentions is striking (+57K USD) — but it's almost entirely a role-mix effect. When compared apples-to-apples within the Data Analyst category, the premium not only disappears but slightly reverses: 89,440 USD (with ML) vs 100,000 USD (without), N=17 caveat applied. The data does not support the "add ML to your resume and earn more as a Data Analyst" narrative; the AI/ML premium is captured by changing role family, not by adding skills within the analyst track.
 
@@ -93,5 +93,5 @@ The three entry-level roles have completely different skill fingerprints (see he
    - `01_exploration.ipynb` — dataset inspection and schema documentation
    - `02_cleaning.ipynb` — filtering, skill extraction, derived columns
    - `03_analysis.ipynb` — the six questions and their findings
-4. Output charts are written to `outputs/` and the cleaned dataset to 
+4. Output charts are written to `Outputs/` and the cleaned dataset to 
    `data/clean/postings_cleaned.csv`.
